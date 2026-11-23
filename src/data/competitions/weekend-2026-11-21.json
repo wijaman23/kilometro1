@@ -1,0 +1,303 @@
+{
+  "id": "weekend-2026-11-21",
+  "date": "2026-11-21",
+  "title": "Retos del finde",
+  "subtitle": "¡Fin de semana de carreras y dorsales para los nuestros!",
+  "intro": "Un fin de semana con grandes retos para Kilómetro1: maratón y 10K en San Sebastián, cross nacional por clubes en Atapuerca, asfalto en Madrid, Cádiz y otras ciudades, y carreras solidarias. ¡Aquí van lxs valientes del equipo!",
+  "closing": [
+    "Desde aquí os mandamos toda la fuerza, concentración y buenas sensaciones.",
+    "Recordad: un día soñasteis con llegar donde hoy estáis. Así que disfrutad de cada metro... y permitíos dar vuestro 100%.",
+    "¡Vamos a por ello, equipo!"
+  ],
+  "runners": [
+    {
+      "name": "José Antonio Pérez",
+      "race": "Maratón de San Sebastián",
+      "goal": "Objetivo finisher sobre 4h",
+      "type": "Maratón",
+      "slug": "jose-antonio-perez-2026-11-21",
+      "details": {
+        "raceDate": "22/11/2026",
+        "distance": "42,195 km",
+        "location": "San Sebastián, Gipuzkoa",
+        "time": "09:00",
+        "raceInfo": "Maratón urbano de San Sebastián. Objetivo completar la distancia reina alrededor de las cuatro horas.",
+        "website": "https://zurichmaratonsansebastian.com/",
+        "routeUrl": "https://zurichmaratonsansebastian.com/wp-content/uploads/2026/11/MAPA-195x195-ZMSS-42k_page-0001-2048x2048.webp",
+        "routeImage": "https://zurichmaratonsansebastian.com/wp-content/uploads/2026/11/MAPA-195x195-ZMSS-42k_page-0001-2048x2048.webp"
+      }
+    },
+    {
+      "name": "Úrsula Campos",
+      "race": "XXX Carrera Popular Puerto Menesteo - 10K",
+      "goal": "Sub 50 minutos",
+      "type": "10K",
+      "slug": "ursula-campos-2026-11-21",
+      "details": {
+        "raceDate": "22/11/2026",
+        "distance": "10 km",
+        "location": "El Puerto de Santa María, Cádiz",
+        "time": "10:00",
+        "raceInfo": "Trigésima edición de la carrera popular, con salida y meta en la Ciudad Deportiva Rafael Sánchez.",
+        "website": "https://www.runnink.com/evento/xxx-carrera-popular-puerto-menesteo/121",
+        "routeUrl": "https://www.runnink.com/evento/xxx-carrera-popular-puerto-menesteo/121",
+        "routeImage": ""
+      }
+    },
+    {
+      "name": "Pablo Cristóbal",
+      "race": "Campeonato de España de Cross por Clubes - Atapuerca",
+      "goal": "Disfrutar con el club y aportar los máximos puntos posibles",
+      "type": "Cross",
+      "slug": "pablo-cristobal-2026-11-21",
+      "details": {
+        "raceDate": "22/11/2026",
+        "distance": "",
+        "location": "Atapuerca, Burgos",
+        "time": "",
+        "raceInfo": "Campeonato de España de campo a través por clubes celebrado en el XXII Cross Internacional de Atapuerca, en el Centro de Arqueología Experimental.",
+        "website": "https://www.crossatapuerca.com/",
+        "routeUrl": "https://www.crossatapuerca.com/nw/categorias-distancias-y-horarios/",
+        "routeImage": ""
+      }
+    },
+    {
+      "name": "Jorge Cubero",
+      "race": "10K de San Sebastián",
+      "goal": "Objetivo 41:30",
+      "type": "10K",
+      "slug": "jorge-cubero-2026-11-21",
+      "details": {
+        "raceDate": "22/11/2026",
+        "distance": "10 km",
+        "location": "San Sebastián, Gipuzkoa",
+        "time": "08:15",
+        "raceInfo": "Carrera de diez kilómetros de San Sebastián. Objetivo bajar de 41 minutos y 30 segundos.",
+        "website": "https://zurichmaratonsansebastian.com/soy-corredor-a/10-km-mss/",
+        "routeUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrKhg1muMpM13hKHnOKn8Y_YwjW7tS_040ZSeSvz4qAw&s=10",
+        "routeImage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrKhg1muMpM13hKHnOKn8Y_YwjW7tS_040ZSeSvz4qAw&s=10"
+      }
+    },
+    {
+      "name": "Carlos Pérez",
+      "race": "Campeonato de España de Cross por Clubes - Atapuerca",
+      "goal": "Disfrutar con el club y aportar los máximos puntos posibles",
+      "type": "Cross",
+      "slug": "carlos-perez-2026-11-21",
+      "details": {
+        "raceDate": "22/11/2026",
+        "distance": "",
+        "location": "Atapuerca, Burgos",
+        "time": "",
+        "raceInfo": "Campeonato de España de campo a través por clubes celebrado en el XXII Cross Internacional de Atapuerca. ",
+        "website": "https://www.crossatapuerca.com/",
+        "routeUrl": "https://www.crossatapuerca.com/nw/categorias-distancias-y-horarios/",
+        "routeImage": ""
+      }
+    },
+    {
+      "name": "Ariadna de Dios",
+      "race": "Maratón de San Sebastián",
+      "goal": "Segunda maratón; conseguir marca personal y romper la barrera de 3h45–3h50",
+      "type": "Maratón",
+      "slug": "ariadna-de-dios-2026-11-21",
+      "details": {
+        "raceDate": "22/11/2026",
+        "distance": "42,195 km",
+        "location": "San Sebastián, Gipuzkoa",
+        "time": "09:00",
+        "raceInfo": "La Zurich Maratón de Donostia-San Sebastián es la segunda maratón más antigua de España (creada en 1978) y celebra su 47.ª edición el domingo 22 de noviembre de 2026.",
+        "website": "https://zurichmaratonsansebastian.com/",
+        "routeUrl": "https://zurichmaratonsansebastian.com/wp-content/uploads/2026/11/MAPA-195x195-ZMSS-42k_page-0001-2048x2048.webp",
+        "routeImage": "https://zurichmaratonsansebastian.com/wp-content/uploads/2026/11/MAPA-195x195-ZMSS-42k_page-0001-2048x2048.webp"
+      }
+    },
+    {
+      "name": "Nerea Garrido",
+      "race": "Maratón de San Sebastián",
+      "goal": "Debut en maratón; objetivo sub 3h45",
+      "type": "Maratón",
+      "slug": "nerea-garrido-2026-11-21",
+      "details": {
+        "raceDate": "22/11/2026",
+        "distance": "42,195 km",
+        "location": "San Sebastián, Gipuzkoa",
+        "time": "09:00",
+        "raceInfo": "Estreno en la distancia reina con el objetivo de completar los 42,195 km en menos de 3 horas y 45 minutos.",
+        "website": "https://zurichmaratonsansebastian.com/",
+        "routeUrl": "https://zurichmaratonsansebastian.com/wp-content/uploads/2026/11/MAPA-195x195-ZMSS-42k_page-0001-2048x2048.webp",
+        "routeImage": "https://zurichmaratonsansebastian.com/wp-content/uploads/2026/11/MAPA-195x195-ZMSS-42k_page-0001-2048x2048.webp"
+      }
+    },
+    {
+      "name": "María Inés",
+      "race": "10K Benidorm",
+      "goal": "Volver a disfrutar de un 10K",
+      "type": "10K",
+      "slug": "maria-ines-2026-11-21",
+      "details": {
+        "raceDate": "22/11/2026",
+        "distance": "10 km",
+        "location": "Benidorm, Alicante",
+        "time": "08:00",
+        "raceInfo": "Carrera de 10 kilómetros en Benidorm.",
+        "website": "https://benidormhalf.com/",
+        "routeUrl": "https://benidormhalf.com/",
+        "routeImage": "https://benidormhalf.com/wp-content/uploads/2026/10/PLANO-CIRCUITO-BH-26-10k-DEF-scaled.jpg"
+      }
+    },
+    {
+      "name": "Natalia Mostolac",
+      "race": "Cursa Ruta 092 Alcúdia",
+      "goal": "Sub 34 minutos",
+      "type": "Carrera popular",
+      "slug": "natalia-mostolac-2026-11-21",
+      "details": {
+        "raceDate": "21/11/2026",
+        "distance": "10 km",
+        "location": "Alcúdia, Mallorca",
+        "time": "10:00",
+        "raceInfo": "Prueba indicada como Ruta 092 Alcúdia.",
+        "website": "https://www.elitechip.net/es/competiciones/iii-cursa-ruta-092-2026",
+        "routeUrl": "https://www.elitechip.net/es/competiciones/iii-cursa-ruta-092-2026",
+        "routeImage": ""
+      }
+    },
+    {
+      "name": "José Carlos Otón",
+      "race": "10K Cartagena",
+      "goal": "Sub 39:30; mejorar marca en la misma prueba",
+      "type": "10K",
+      "slug": "jose-carlos-oton-2026-11-21",
+      "details": {
+        "raceDate": "22/11/2026",
+        "distance": "10 km",
+        "location": "Cartagena, Murcia",
+        "time": "",
+        "raceInfo": "Carrera de diez kilómetros en Cartagena.",
+        "website": "",
+        "routeUrl": "",
+        "routeImage": ""
+      }
+    },
+    {
+      "name": "Roberto Alconada",
+      "race": "XXX Carrera Popular Puerto Menesteo - 10K",
+      "goal": "Sub 57 minutos; sumar kilómetros de cara a su primera media",
+      "type": "10K",
+      "slug": "roberto-alconada-2026-11-21",
+      "details": {
+        "raceDate": "22/11/2026",
+        "distance": "10 km",
+        "location": "El Puerto de Santa María, Cádiz",
+        "time": "10:00",
+        "raceInfo": "Trigésima edición de la carrera popular, con salida y meta en la Ciudad Deportiva Rafael Sánchez.",
+        "website": "https://www.runnink.com/evento/xxx-carrera-popular-puerto-menesteo/121",
+        "routeUrl": "https://www.runnink.com/evento/xxx-carrera-popular-puerto-menesteo/121",
+        "routeImage": ""
+      }
+    },
+    {
+      "name": "Òscar Pareja",
+      "race": "Media Maratón del Maresme",
+      "goal": "Disfrutar cada metro y buscar sub 1h55",
+      "type": "Media maratón",
+      "slug": "oscar-pareja-2026-11-21",
+      "details": {
+        "raceDate": "22/11/2026",
+        "distance": "21,097 km",
+        "location": "Maresme, Barcelona",
+        "time": "",
+        "raceInfo": "Media maratón en la comarca del Maresme.",
+        "website": "https://lacursadani.com/service/cursa-dani-maresme/",
+        "routeUrl": "https://lacursadani.com/service/cursa-dani-maresme/",
+        "routeImage": ""
+      }
+    },
+    {
+      "name": "Marta Pastor",
+      "race": "Carrera de la Mujer Barcelona",
+      "goal": "Sub 47 minutos",
+      "type": "Carrera popular",
+      "slug": "marta-pastor-2026-11-21",
+      "details": {
+        "raceDate": "22/11/2026",
+        "distance": "10 km",
+        "location": "Barcelona",
+        "time": "10:00",
+        "raceInfo": "Carrera de la Mujer de Barcelona.",
+        "website": "",
+        "routeUrl": "",
+        "routeImage": ""
+      }
+    },
+    {
+      "name": "Ruth Lucila",
+      "race": "5K Montesinos",
+      "goal": "Sub 28:30",
+      "type": "5K",
+      "slug": "ruth-lucila-2026-11-21",
+      "details": {
+        "raceDate": "22/11/2026",
+        "distance": "5 km",
+        "location": "Los Montesinos, Alicante",
+        "time": "",
+        "raceInfo": "Prueba de cinco kilómetros en Los Montesinos.",
+        "website": "",
+        "routeUrl": "",
+        "routeImage": ""
+      }
+    },
+    {
+      "name": "Maria del Mar Román",
+      "race": "Zara Athleticz Speed Run",
+      "goal": "Buen calentón por la ciudad de Madrid",
+      "type": "10K",
+      "slug": "maria-del-mar-roman-2026-11-21",
+      "details": {
+        "raceDate": "22/11/2026",
+        "distance": "10 km",
+        "location": "Madrid",
+        "time": "09:00–09:15 (por oleadas)",
+        "raceInfo": "Tercera edición de la carrera urbana homologada de 10 km, con salida en el paseo de la Castellana y meta en el paseo de las Yeserías. Salidas escalonadas según marca prevista.",
+        "website": "https://www.speedrun.es/",
+        "routeUrl": "https://www.speedrun.es/reglamento.php",
+        "routeImage": ""
+      }
+    },
+    {
+      "name": "Isabel Romero",
+      "race": "5K contra el páncreas",
+      "goal": "Disfrutar en compañía de una carrera solidaria",
+      "type": "5K",
+      "slug": "isabel-romero-2026-11-21",
+      "details": {
+        "raceDate": "22/11/2026",
+        "distance": "5 km",
+        "location": "",
+        "time": "",
+        "raceInfo": "Carrera solidaria contra el cáncer de páncreas. ",
+        "website": "",
+        "routeUrl": "",
+        "routeImage": ""
+      }
+    },
+    {
+      "name": "Álvaro Sánchez",
+      "race": "5K Carrera de la Mujer Tarragona",
+      "goal": "Disfrutar en compañía de un bonito evento",
+      "type": "5K",
+      "slug": "alvaro-sanchez-2026-11-21",
+      "details": {
+        "raceDate": "",
+        "distance": "5 km",
+        "location": "Tarragona",
+        "time": "",
+        "raceInfo": "Prueba de cinco kilómetros indicada como Carrera de la Mujer de Tarragona.",
+        "website": "",
+        "routeUrl": "",
+        "routeImage": ""
+      }
+    }
+  ]
+}
