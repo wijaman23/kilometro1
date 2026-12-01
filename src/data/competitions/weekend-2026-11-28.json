@@ -1,0 +1,65 @@
+{
+  "id": "weekend-2026-11-28",
+  "date": "2026-11-28",
+  "title": "Retos del finde",
+  "subtitle": "¡Fin de semana de carreras y dorsales para los nuestros!",
+  "intro": "¡Aquí van lxs valientes del equipo!",
+  "closing": [
+    "Desde aquí os mandamos toda la fuerza, concentración y buenas sensaciones.",
+    "Recordad: un día soñasteis con llegar donde hoy estáis. Así que disfrutad de cada metro... y permitíos dar vuestro 100%.",
+    "¡Vamos a por ello, equipo!"
+  ],
+  "runners": [
+    {
+      "name": "Nerea García",
+      "race": "Santurce - Bilbao",
+      "goal": "Dar caña en la emblemática carrera, bajando la 1h32!",
+      "type": "15K",
+      "slug": "nerea-garcia-2026-11-28",
+      "details": {
+        "raceDate": "29/11/2026",
+        "distance": "15 km",
+        "location": "Santurtzi - Bilbao, Bizkaia",
+        "time": "11:00",
+        "raceInfo": "La XXXVIII Carrera Internacional Desde Santurce a Bilbao es una de las pruebas populares más emblemáticas de Bizkaia. No es una media maratón ni un 10K, sino una",
+        "website": "https://web.rockthesport.com/es/event/santurcebilbao26",
+        "routeUrl": "https://web.rockthesport.com/es/event/santurcebilbao26",
+        "routeImage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzNs6G214WpU3PNnZVtquVwM-REWCFjuBUbXPrzv1yuG2o_Mo0RzYZ7wQ&s=10"
+      }
+    },
+    {
+      "name": "Andrea Herrera",
+      "race": "Trail Ibiza 10k Diurno",
+      "goal": "¡Disfrutar del primer trail!",
+      "type": "Trail",
+      "slug": "andrea-herrera-2026-11-28",
+      "details": {
+        "raceDate": "29/11/2026",
+        "distance": "10 km",
+        "location": "Ibiza, Illes Balears",
+        "time": "",
+        "raceInfo": "",
+        "website": "",
+        "routeUrl": "",
+        "routeImage": ""
+      }
+    },
+    {
+      "name": "Sara Rubio",
+      "race": "Entre dinosaurios Villa de Igea",
+      "goal": "Entreno con dorsal, destinado a coger sensaciones a futuros retos!",
+      "type": "Trail",
+      "slug": "sara-rubio-2026-11-28",
+      "details": {
+        "raceDate": "29/11/2026",
+        "distance": "",
+        "location": "Igea, La Rioja",
+        "time": "",
+        "raceInfo": "",
+        "website": "",
+        "routeUrl": "",
+        "routeImage": ""
+      }
+    }
+  ]
+}
