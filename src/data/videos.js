@@ -1,4 +1,18 @@
 const videos = [
+
+      {
+        id: 40,
+        titulo: 'Mentalidad Imparable KM1 | Supera el autosabotaje y domina tu diálogo interno',
+        categoriaPrincipal: 'Sesión de Mentalidad',
+        categorias: ['Mentalidad'],
+        fecha: '2026-12-02',
+        descripcion:
+          'Descubre cómo identificar y superar el autosabotaje para mejorar tu rendimiento como corredor. Aprende a reconocer las amenazas de fracaso, transformar los pensamientos negativos en afirmaciones constructivas y utilizar el diálogo interno motivacional e instructivo. Entrena tu mente para afrontar los retos con mayor confianza y gestionar la presión durante las competiciones.',
+        enlace: 'https://fathom.video/share/fX8yUvfnm_fv1-3ih943Qwb5BwbM1Qtx',
+        thumbnail: '/thumbnails/mentalidad-diciembre-2026.png',
+        duracion: '1:00:09',
+        abrirExterno: true,
+      },
       {
       id: 39,
       titulo: 'Mentalidad KM1 | Supera tus bloqueos y alcanza tus objetivos',
