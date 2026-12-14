@@ -250,13 +250,12 @@
 }
 
 .competition-filter-panel {
-  width: 100%;
+  width: min(780px, calc(100vw - 40px));
   margin-top: 12px;
-  padding: 16px;
+  padding: 18px;
 
   display: grid;
-  grid-template-columns: 0.8fr 1.2fr;
-  gap: 15px;
+  gap: 14px;
 
   border-radius: 24px;
 
@@ -272,12 +271,12 @@
     0 26px 70px rgba(0, 0, 0, 0.34),
     inset 0 1px 0 rgba(255, 255, 255, 0.06);
 
+  max-height: min(72vh, 560px);
+  overflow-y: auto;
   animation: filterIn 0.24s ease both;
 }
 
 .competition-filter-head {
-  grid-column: 1 / -1;
-
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -306,6 +305,7 @@
   background: rgba(255, 255, 255, 0.06);
   color: rgba(255, 255, 255, 0.76);
   cursor: pointer;
+  flex: 0 0 auto;
 
   transition:
     transform 0.2s ease,
@@ -319,12 +319,25 @@
   background: rgba(143, 255, 100, 0.08);
 }
 
-.filter-block {
+.filter-controls {
   display: grid;
-  gap: 9px;
+  grid-template-columns: minmax(150px, 0.32fr) minmax(0, 1fr);
+  gap: 14px;
 }
 
-.filter-block > span {
+.filter-select-field {
+  position: relative;
+
+  display: grid;
+  align-content: start;
+  gap: 7px;
+  min-width: 0;
+}
+
+.filter-select-field > span,
+.filter-weekends > span {
+  display: block;
+
   color: rgba(255, 255, 255, 0.48);
 
   font-size: 9px;
@@ -334,10 +347,69 @@
   text-transform: uppercase;
 }
 
-.filter-options,
+.filter-select-field::after {
+  content: "⌄";
+  position: absolute;
+  right: 12px;
+  bottom: 10px;
+
+  color: #a4ff79;
+  font-size: 15px;
+  font-weight: 900;
+  pointer-events: none;
+}
+
+.filter-select-field select {
+  width: 100%;
+  min-width: 0;
+  min-height: 42px;
+  padding: 0 34px 0 12px;
+
+  appearance: none;
+  border: 1px solid rgba(143, 255, 100, 0.24);
+  border-radius: 12px;
+  outline: none;
+
+  background: rgba(255, 255, 255, 0.055);
+  color: #fff;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 800;
+  text-transform: capitalize;
+  cursor: pointer;
+}
+
+.filter-select-field select:focus-visible {
+  border-color: #a4ff79;
+  box-shadow: 0 0 0 3px rgba(143, 255, 100, 0.16);
+}
+
+.filter-select-field option {
+  background: #111711;
+  color: #fff;
+}
+
+.filter-month-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  align-content: start;
+  gap: 7px;
+}
+
+.filter-month-select {
+  display: none;
+}
+
+.filter-weekends {
+  grid-column: 1 / -1;
+  display: grid;
+  gap: 9px;
+  min-width: 0;
+}
+
 .week-options {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
   gap: 8px;
 }
 
@@ -359,49 +431,74 @@
 }
 
 .month-option {
-  min-height: 34px;
-  padding: 0 13px;
+  min-width: 0;
+  min-height: 36px;
+  padding: 0 8px;
 
-  border-radius: 999px;
+  border-radius: 11px;
 
-  font-size: 10.5px;
+  font-size: 10px;
   font-weight: 850;
 
   text-transform: capitalize;
+  white-space: nowrap;
 }
 
 .week-option {
-  width: 64px;
-  height: 64px;
+  width: 100%;
+  min-width: 0;
+  min-height: 60px;
+  padding: 9px 12px;
 
-  padding: 6px;
-
-  display: grid;
-  align-content: center;
-  justify-items: center;
-  gap: 2px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
 
   border-radius: 14px;
-  text-align: center;
+  text-align: left;
 }
 
-.week-option strong {
+.week-option-date {
+  min-width: 0;
+
   color: rgba(255, 255, 255, 0.88);
 
-  font-size: 11px;
+  font-size: 12px;
+  line-height: 1.25;
+  font-weight: 950;
+}
+
+.week-option-count {
+  min-width: 58px;
+  padding: 5px 7px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+
+  border-radius: 9px;
+  background: rgba(143, 255, 100, 0.09);
+  flex: 0 0 auto;
+}
+
+.week-option-count strong {
+  color: #a4ff79;
+
+  font-size: 14px;
   line-height: 1;
   font-weight: 950;
 }
 
-.week-option small {
-  color: rgba(255, 255, 255, 0.46);
+.week-option-count small {
+  color: rgba(255, 255, 255, 0.65);
 
-  font-size: 6px;
-  line-height: 1;
+  font-size: 8px;
+  line-height: 1.1;
   font-weight: 900;
 
-  letter-spacing: 0.8px;
-  text-transform: uppercase;
+  text-transform: lowercase;
 }
 
 .month-option:hover,
@@ -418,8 +515,37 @@
     0 0 20px rgba(143, 255, 100, 0.08);
 }
 
-.week-option.active strong {
-  color: var(--km-green-soft);
+.month-option.active,
+.week-option.active {
+  color: #07120a;
+  border-color: #b7ff93;
+  background: #a4f878;
+
+  box-shadow:
+    0 10px 24px rgba(0, 0, 0, 0.2),
+    0 0 20px rgba(143, 255, 100, 0.18);
+}
+
+.month-option.active {
+  transform: none;
+}
+
+.week-option.active .week-option-date,
+.week-option.active .week-option-count strong,
+.week-option.active .week-option-count small {
+  color: #07120a;
+}
+
+.week-option.active .week-option-count {
+  background: rgba(7, 18, 10, 0.1);
+}
+
+.weekend-filter-button:focus-visible,
+.competition-filter-head button:focus-visible,
+.month-option:focus-visible,
+.week-option:focus-visible {
+  outline: 2px solid #b7ff93;
+  outline-offset: 3px;
 }
 
 /* SECTION */
@@ -656,10 +782,6 @@
   .competitions-grid {
     grid-template-columns: repeat(3, 1fr);
   }
-
-  .competition-filter-panel {
-    grid-template-columns: 1fr;
-  }
 }
 
 @media (max-width: 620px) {
@@ -740,25 +862,51 @@
 
   .competition-filter-panel {
     width: 100%;
-    grid-template-columns: 1fr;
     padding: 13px;
     border-radius: 20px;
   }
 
-  .month-option {
-    min-height: 32px;
-    padding: 0 12px;
-    font-size: 10.5px;
+  .competition-filter-head button {
+    width: 44px;
+    height: 44px;
+  }
+
+  .filter-controls {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 10px;
+  }
+
+  .filter-year-select {
+    grid-column: 1;
+  }
+
+  .filter-month-grid {
+    display: none;
+  }
+
+  .filter-month-select {
+    display: grid;
+    grid-column: 2;
+  }
+
+  .filter-select-field select {
+    min-height: 48px;
+    font-size: 12px;
+  }
+
+  .filter-weekends {
+    grid-column: 1 / -1;
+  }
+
+  .week-options {
+    grid-template-columns: minmax(0, 1fr);
+    max-height: 36vh;
+    overflow-y: auto;
   }
 
   .week-option {
-    width: 64px;
-    height: 72px;
-    padding: 8px 6px;
-  }
-
-  .week-option strong {
-    font-size: 13px;
+    min-height: 56px;
+    padding: 9px 10px;
   }
 
   .competitions-section-head {

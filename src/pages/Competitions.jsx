@@ -14,34 +14,53 @@ const competitionWeeks = Object.values(competitionModules).map(
   module => module.default,
 )
 
-function formatMonth(date) {
-  return new Date(date).toLocaleDateString('es-ES', {
-    month: 'long',
-    year: 'numeric',
-  })
+function parseCompetitionDate(date) {
+  const [year, month, day] = date.split('-').map(Number)
+
+  return new Date(year, month - 1, day)
 }
 
 function formatWeekendParts(date) {
-  const start = new Date(date)
-  const end = new Date(date)
+  const start = parseCompetitionDate(date)
+  const end = parseCompetitionDate(date)
 
   end.setDate(start.getDate() + 1)
 
+  const startMonth = start
+    .toLocaleDateString('es-ES', { month: 'short' })
+    .replace('.', '')
+    .toUpperCase()
+  const endMonth = end
+    .toLocaleDateString('es-ES', { month: 'short' })
+    .replace('.', '')
+    .toUpperCase()
+  const startDay = start.getDate()
+  const endDay = end.getDate()
+  const endYear = end.getFullYear()
+
+  if (start.getFullYear() !== endYear) {
+    return {
+      label: `${startDay} ${startMonth} ${start.getFullYear()} — ${endDay} ${endMonth} ${endYear}`,
+    }
+  }
+
+  if (start.getMonth() !== end.getMonth()) {
+    return {
+      label: `${startDay} ${startMonth} — ${endDay} ${endMonth} ${endYear}`,
+    }
+  }
+
   return {
-    range: `${start.toLocaleDateString('es-ES', {
-      day: '2-digit',
-    })}-${end.toLocaleDateString('es-ES', {
-      day: '2-digit',
-    })}`,
-    month: end.toLocaleDateString('es-ES', { month: 'long' }).toUpperCase(),
-    year: end.getFullYear(),
+    label: `${startDay}–${endDay} ${endMonth} ${endYear}`,
   }
 }
 
 function Competitions() {
   const sortedWeeks = useMemo(() => {
     return [...competitionWeeks].sort(
-      (a, b) => new Date(b.date) - new Date(a.date),
+      (a, b) =>
+        parseCompetitionDate(b.date).getTime() -
+        parseCompetitionDate(a.date).getTime(),
     )
   }, [])
 
@@ -51,25 +70,77 @@ function Competitions() {
   const currentWeek =
     sortedWeeks.find(week => week.date === selectedDate) || sortedWeeks[0]
 
-  const currentMonth = formatMonth(selectedDate)
   const currentWeekend = formatWeekendParts(currentWeek.date)
+  const selectedDateParts = parseCompetitionDate(currentWeek.date)
+  const selectedYear = selectedDateParts.getFullYear()
+  const selectedMonth = selectedDateParts.getMonth()
+  const years = useMemo(
+    () => [
+      ...new Set(
+        sortedWeeks.map(week =>
+          parseCompetitionDate(week.date).getFullYear(),
+        ),
+      ),
+    ],
+    [sortedWeeks],
+  )
 
-  const months = useMemo(() => {
-    return [...new Set(sortedWeeks.map(week => formatMonth(week.date)))]
-  }, [sortedWeeks])
+  const monthsForYear = useMemo(() => {
+    const months = new Map()
+
+    sortedWeeks.forEach(week => {
+      const date = parseCompetitionDate(week.date)
+
+      if (date.getFullYear() === selectedYear) {
+        months.set(date.getMonth(), {
+          value: date.getMonth(),
+          label: date.toLocaleDateString('es-ES', { month: 'long' }),
+        })
+      }
+    })
+
+    return [...months.values()].sort((a, b) => a.value - b.value)
+  }, [selectedYear, sortedWeeks])
 
   const weeksByMonth = useMemo(() => {
-    return sortedWeeks.filter(week => formatMonth(week.date) === currentMonth)
-  }, [currentMonth, sortedWeeks])
+    return sortedWeeks.filter(week => {
+      const date = parseCompetitionDate(week.date)
+
+      return (
+        date.getFullYear() === selectedYear &&
+        date.getMonth() === selectedMonth
+      )
+    })
+  }, [selectedMonth, selectedYear, sortedWeeks])
+
+  const changeYear = year => {
+    const firstWeekOfYear = sortedWeeks.find(
+      week => parseCompetitionDate(week.date).getFullYear() === Number(year),
+    )
+
+    if (firstWeekOfYear) {
+      setSelectedDate(firstWeekOfYear.date)
+    }
+  }
 
   const changeMonth = month => {
-    const firstWeekOfMonth = sortedWeeks.find(
-      week => formatMonth(week.date) === month,
-    )
+    const firstWeekOfMonth = sortedWeeks.find(week => {
+      const date = parseCompetitionDate(week.date)
+
+      return (
+        date.getFullYear() === selectedYear &&
+        date.getMonth() === Number(month)
+      )
+    })
 
     if (firstWeekOfMonth) {
       setSelectedDate(firstWeekOfMonth.date)
     }
+  }
+
+  const selectWeekend = date => {
+    setSelectedDate(date)
+    setShowFilters(false)
   }
 
   return (
@@ -97,20 +168,24 @@ function Competitions() {
                   ? 'weekend-filter-button active'
                   : 'weekend-filter-button'
               }
+              aria-expanded={showFilters}
+              aria-controls="competition-filter-panel"
               onClick={() => setShowFilters(!showFilters)}
             >
               <span className="weekend-filter-icon">▣</span>
 
               <strong>
-                Finde del <em>{currentWeekend.range}</em>{' '}
-                {currentWeekend.month} {currentWeekend.year}
+                Finde del <em>{currentWeekend.label}</em>
               </strong>
 
               <span className="weekend-filter-arrow">⌄</span>
             </button>
 
             {showFilters && (
-              <div className="competition-filter-panel">
+              <div
+                className="competition-filter-panel"
+                id="competition-filter-panel"
+              >
                 <div className="competition-filter-head">
                   <strong>Cambiar finde</strong>
 
@@ -123,54 +198,88 @@ function Competitions() {
                   </button>
                 </div>
 
-                <div className="filter-block">
-                  <span>Mes</span>
+                <div className="filter-controls">
+                  <label className="filter-select-field filter-year-select">
+                    <span>Año</span>
+                    <select
+                      value={selectedYear}
+                      onChange={event => changeYear(event.target.value)}
+                    >
+                      {years.map(year => (
+                        <option key={year} value={year}>
+                          {year}
+                        </option>
+                      ))}
+                    </select>
+                  </label>
 
-                  <div className="filter-options">
-                    {months.map(month => (
+                  <div
+                    className="filter-month-grid"
+                    role="group"
+                    aria-label="Mes"
+                  >
+                    {monthsForYear.map(month => (
                       <button
                         type="button"
-                        key={month}
+                        key={month.value}
                         className={
-                          month === currentMonth
+                          month.value === selectedMonth
                             ? 'month-option active'
                             : 'month-option'
                         }
-                        onClick={() => changeMonth(month)}
+                        aria-pressed={month.value === selectedMonth}
+                        onClick={() => changeMonth(month.value)}
                       >
-                        {month}
+                        {month.label}
                       </button>
                     ))}
                   </div>
-                </div>
 
-                <div className="filter-block">
-                  <span>Semana</span>
+                  <label className="filter-select-field filter-month-select">
+                    <span>Mes</span>
+                    <select
+                      value={selectedMonth}
+                      onChange={event => changeMonth(event.target.value)}
+                    >
+                      {monthsForYear.map(month => (
+                        <option key={month.value} value={month.value}>
+                          {month.label}
+                        </option>
+                      ))}
+                    </select>
+                  </label>
 
-                  <div className="week-options">
-                    {weeksByMonth.map(week => {
-                      const weekend = formatWeekendParts(week.date)
+                  <section className="filter-weekends">
+                    <span>Fines de semana disponibles</span>
 
-                      return (
-                        <button
-                          type="button"
-                          key={week.id}
-                          className={
-                            week.date === selectedDate
-                              ? 'week-option active'
-                              : 'week-option'
-                          }
-                          onClick={() => {
-                            setSelectedDate(week.date)
-                            setShowFilters(false)
-                          }}
-                        >
-                          <strong>{weekend.range}</strong>
-                          <small>{weekend.month}</small>
-                        </button>
-                      )
-                    })}
-                  </div>
+                    <div className="week-options">
+                      {weeksByMonth.map(week => {
+                        const weekend = formatWeekendParts(week.date)
+
+                        return (
+                          <button
+                            type="button"
+                            key={week.id}
+                            className={
+                              week.date === selectedDate
+                                ? 'week-option active'
+                                : 'week-option'
+                            }
+                            aria-pressed={week.date === selectedDate}
+                            onClick={() => selectWeekend(week.date)}
+                          >
+                            <span className="week-option-date">
+                              {weekend.label}
+                            </span>
+                            <span className="week-option-count">
+                              <strong>{week.runners.length}</strong>
+                              <small>corredores</small>
+                            </span>
+                          </button>
+                        )
+                      })}
+                    </div>
+                  </section>
                 </div>
               </div>
             )}
