@@ -1,0 +1,218 @@
+{
+  "id": "weekend-2026-12-12",
+  "date": "2026-12-12",
+  "title": "Retos del finde",
+  "subtitle": "¡Fin de semana de carreras y dorsales para los nuestros!",
+  "intro": "¡Aquí van lxs valientes del equipo!",
+  "closing": [
+    "Desde aquí os mandamos toda la fuerza, concentración y buenas sensaciones.",
+    "Recordad: un día soñasteis con llegar donde hoy estáis. Así que disfrutad de cada metro... y permitíos dar vuestro 100%❤️‍🔥",
+    "¡Vamos a por ello equipo!🔥"
+  ],
+  "runners": [
+    {
+      "name": "Adrian Ortega",
+      "race": "10k de las Empresas Madrid",
+      "goal": "Objetivo de ritmo sub 4:05",
+      "type": "10K",
+      "slug": "adrian-ortega-2026-12-12",
+      "details": {
+        "raceDate": "",
+        "distance": "",
+        "location": "",
+        "time": "",
+        "raceInfo": "",
+        "website": "",
+        "routeUrl": "",
+        "routeImage": ""
+      }
+    },
+    {
+      "name": "Arantxa Campos",
+      "race": "10k contra el Cáncer de Pancreas",
+      "goal": "Volver a competir con las mejores sensaciones de cara a próximos retos",
+      "type": "10K",
+      "slug": "arantxa-campos-2026-12-12",
+      "details": {
+        "raceDate": "",
+        "distance": "",
+        "location": "",
+        "time": "",
+        "raceInfo": "",
+        "website": "",
+        "routeUrl": "",
+        "routeImage": ""
+      }
+    },
+    {
+      "name": "Juande Ortiz",
+      "race": "Media maratón de Córdoba",
+      "goal": "Disfrutar con un sub 1h55!",
+      "type": "Media maratón",
+      "slug": "juande-ortiz-2026-12-12",
+      "details": {
+        "raceDate": "",
+        "distance": "",
+        "location": "",
+        "time": "",
+        "raceInfo": "",
+        "website": "",
+        "routeUrl": "",
+        "routeImage": ""
+      }
+    },
+    {
+      "name": "Ariadna de Dios",
+      "race": "Media maratón de Sevilla",
+      "goal": "Comprobar estado post San Sebastián!",
+      "type": "Media maratón",
+      "slug": "ariadna-de-dios-2026-12-12",
+      "details": {
+        "raceDate": "",
+        "distance": "",
+        "location": "",
+        "time": "",
+        "raceInfo": "",
+        "website": "",
+        "routeUrl": "",
+        "routeImage": ""
+      }
+    },
+    {
+      "name": "Aurelio Escribano",
+      "race": "Carrera de las empresas Madrid",
+      "goal": "Vamos a atacar el sub 50´!",
+      "type": "Carrera de empresas",
+      "slug": "aurelio-escribano-2026-12-12",
+      "details": {
+        "raceDate": "",
+        "distance": "",
+        "location": "",
+        "time": "",
+        "raceInfo": "",
+        "website": "",
+        "routeUrl": "",
+        "routeImage": ""
+      }
+    },
+    {
+      "name": "Vero Ferrnández",
+      "race": "5k Castillo de Marcilla",
+      "goal": "Encontrar muy buenas sensaciones en un entreno con dorsal!",
+      "type": "5K",
+      "slug": "vero-ferrnandez-2026-12-12",
+      "details": {
+        "raceDate": "",
+        "distance": "",
+        "location": "",
+        "time": "",
+        "raceInfo": "",
+        "website": "",
+        "routeUrl": "",
+        "routeImage": ""
+      }
+    },
+    {
+      "name": "Reyes García",
+      "race": "Media maratón de Sevilla",
+      "goal": "Buscamos un debut soñado en casa!",
+      "type": "Media maratón",
+      "slug": "reyes-garcia-2026-12-12",
+      "details": {
+        "raceDate": "",
+        "distance": "",
+        "location": "",
+        "time": "",
+        "raceInfo": "",
+        "website": "",
+        "routeUrl": "",
+        "routeImage": ""
+      }
+    },
+    {
+      "name": "Chema Esteban",
+      "race": "10k Alcobendas",
+      "goal": "Primer 10k, vamos a por el sub 57!",
+      "type": "10K",
+      "slug": "chema-esteban-2026-12-12",
+      "details": {
+        "raceDate": "",
+        "distance": "",
+        "location": "",
+        "time": "",
+        "raceInfo": "",
+        "website": "",
+        "routeUrl": "",
+        "routeImage": ""
+      }
+    },
+    {
+      "name": "José Carlos Otón",
+      "race": "Mar menor running challenge",
+      "goal": "Reventar una más del circuito!",
+      "type": "Running",
+      "slug": "jose-carlos-oton-2026-12-12",
+      "details": {
+        "raceDate": "",
+        "distance": "",
+        "location": "",
+        "time": "",
+        "raceInfo": "",
+        "website": "",
+        "routeUrl": "",
+        "routeImage": ""
+      }
+    },
+    {
+      "name": "Òscar Pareja",
+      "race": "10k solidaria Sabadell",
+      "goal": "Entreno con dorsal, a por un sub 54´!",
+      "type": "10K",
+      "slug": "oscar-pareja-2026-12-12",
+      "details": {
+        "raceDate": "",
+        "distance": "",
+        "location": "",
+        "time": "",
+        "raceInfo": "",
+        "website": "",
+        "routeUrl": "",
+        "routeImage": ""
+      }
+    },
+    {
+      "name": "Ruth Lucila",
+      "race": "10k Manga del Mar",
+      "goal": "Atacar la hora!",
+      "type": "10K",
+      "slug": "ruth-lucila-2026-12-12",
+      "details": {
+        "raceDate": "",
+        "distance": "",
+        "location": "",
+        "time": "",
+        "raceInfo": "",
+        "website": "",
+        "routeUrl": "",
+        "routeImage": ""
+      }
+    },
+    {
+      "name": "Daniel Matarranz",
+      "race": "Carrera popular el Tejar",
+      "goal": "Hacer de liebre para bajar de 29’!",
+      "type": "Carrera popular",
+      "slug": "daniel-matarranz-2026-12-12",
+      "details": {
+        "raceDate": "",
+        "distance": "",
+        "location": "",
+        "time": "",
+        "raceInfo": "",
+        "website": "",
+        "routeUrl": "",
+        "routeImage": ""
+      }
+    }
+  ]
+}

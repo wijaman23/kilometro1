@@ -1,0 +1,150 @@
+{
+  "id": "weekend-2026-12-05",
+  "date": "2026-12-05",
+  "title": "Retos del finde",
+  "subtitle": "¡Fin de semana de carreras y dorsales para los nuestros!",
+  "intro": "¡Aquí van lxs valientes del equipo!",
+  "closing": [
+    "Desde aquí os mandamos toda la fuerza, concentración y buenas sensaciones.",
+    "Recordad: un día soñasteis con llegar donde hoy estáis. Así que disfrutad de cada metro... y permitíos dar vuestro 100%❤️‍🔥",
+    "¡Vamos a por ello equipo!🔥"
+  ],
+  "runners": [
+    {
+      "name": "Seve Arias",
+      "race": "Maratón Valencia Trinidad Alfonso Zurich",
+      "goal": "Maraton dedicado para cerrar un año perfecto!",
+      "type": "Maratón",
+      "slug": "seve-arias-2026-12-05",
+      "details": {
+        "raceDate": "",
+        "distance": "",
+        "location": "",
+        "time": "",
+        "raceInfo": "",
+        "website": "https://www.valenciaciudaddelrunning.com/maraton/maraton/",
+        "routeUrl": "",
+        "routeImage": ""
+      }
+    },
+    {
+      "name": "Fran Chafer",
+      "race": "Maratón Valencia Trinidad Alfonso Zurich",
+      "goal": "Disfrutar de otro maratón tras NY!",
+      "type": "Maratón",
+      "slug": "fran-chafer-2026-12-05",
+      "details": {
+        "raceDate": "",
+        "distance": "",
+        "location": "",
+        "time": "",
+        "raceInfo": "",
+        "website": "https://www.valenciaciudaddelrunning.com/maraton/maraton/",
+        "routeUrl": "",
+        "routeImage": ""
+      }
+    },
+    {
+      "name": "Judit Claret",
+      "race": "Carra Solidaria ELA Totana",
+      "goal": "Volver a ponernos un dorsal!",
+      "type": "Carrera",
+      "slug": "judit-claret-2026-12-05",
+      "details": {
+        "raceDate": "",
+        "distance": "",
+        "location": "",
+        "time": "",
+        "raceInfo": "",
+        "website": "",
+        "routeUrl": "",
+        "routeImage": ""
+      }
+    },
+    {
+      "name": "Gerard Mateu",
+      "race": "Maratón Valencia Trinidad Alfonso Zurich",
+      "goal": "Vamos a atacar el sub 4h!",
+      "type": "Maratón",
+      "slug": "gerard-mateu-2026-12-05",
+      "details": {
+        "raceDate": "",
+        "distance": "",
+        "location": "",
+        "time": "",
+        "raceInfo": "",
+        "website": "https://www.valenciaciudaddelrunning.com/maraton/maraton/",
+        "routeUrl": "",
+        "routeImage": ""
+      }
+    },
+    {
+      "name": "José Carlos Otón",
+      "race": "11k Torrepacheco",
+      "goal": "Reventar tiempos, vamos a por un sub 43:15!",
+      "type": "11K",
+      "slug": "jose-carlos-oton-2026-12-05",
+      "details": {
+        "raceDate": "",
+        "distance": "",
+        "location": "",
+        "time": "",
+        "raceInfo": "",
+        "website": "",
+        "routeUrl": "",
+        "routeImage": ""
+      }
+    },
+    {
+      "name": "Rhode Rizque",
+      "race": "10k Figueres",
+      "goal": "Volver a las carreras!, además de llevarnos una marca personal!",
+      "type": "10K",
+      "slug": "rhode-rizque-2026-12-05",
+      "details": {
+        "raceDate": "",
+        "distance": "",
+        "location": "",
+        "time": "",
+        "raceInfo": "",
+        "website": "",
+        "routeUrl": "",
+        "routeImage": ""
+      }
+    },
+    {
+      "name": "Horacio Vega",
+      "race": "Maratón Valencia Trinidad Alfonso Zurich",
+      "goal": "Tras una preparación de mucho pedal, vamos a por ese sub 3h50!",
+      "type": "Maratón",
+      "slug": "horacio-vega-2026-12-05",
+      "details": {
+        "raceDate": "",
+        "distance": "",
+        "location": "",
+        "time": "",
+        "raceInfo": "",
+        "website": "https://www.valenciaciudaddelrunning.com/maraton/maraton/",
+        "routeUrl": "",
+        "routeImage": ""
+      }
+    },
+    {
+      "name": "Vladimir Velasco",
+      "race": "Maratón Valencia Trinidad Alfonso Zurich",
+      "goal": "Vamos a por una marca personal en Valencia!",
+      "type": "Maratón",
+      "slug": "vladimir-velasco-2026-12-05",
+      "details": {
+        "raceDate": "",
+        "distance": "",
+        "location": "",
+        "time": "",
+        "raceInfo": "",
+        "website": "https://www.valenciaciudaddelrunning.com/maraton/maraton/",
+        "routeUrl": "",
+        "routeImage": ""
+      }
+    }
+  ]
+}
