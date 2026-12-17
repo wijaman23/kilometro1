@@ -1,5 +1,17 @@
 const videos = [
-
+      {
+        id: 41,
+        titulo: 'Mentalidad Imparable KM1 | Balance 2026 y objetivos SMART 2027',
+        categoriaPrincipal: 'Sesión de Mentalidad',
+        categorias: ['Mentalidad'],
+        fecha: '2026-12-16',
+        descripcion:
+          'Aprende a evaluar tu rendimiento de 2026 mediante datos objetivos, identificar los hábitos que te han permitido mejorar y detectar aquellos que debes ajustar o abandonar. Descubre cómo establecer objetivos SMART para 2027 y convertir tus metas deportivas en acciones concretas, priorizando la constancia y los objetivos de proceso.',
+        enlace: 'https://fathom.video/share/cDC8sJPKv_oRRBgxKyoqN8wXWPy7FAkS',
+        thumbnail: '/thumbnails/mentalidad-diciembre-16-2026.png',
+        duracion: '59:00',
+        abrirExterno: true,
+      },
       {
         id: 40,
         titulo: 'Mentalidad Imparable KM1 | Supera el autosabotaje y domina tu diálogo interno',
