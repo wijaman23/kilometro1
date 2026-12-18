@@ -1,0 +1,184 @@
+{
+  "id": "weekend-2026-12-19",
+  "date": "2026-12-19",
+  "title": "Retos del finde",
+  "subtitle": "¡Fin de semana de carreras y dorsales para los nuestros!",
+  "intro": "¡Aquí van lxs valientes del equipo!",
+  "closing": [
+    "Desde aquí os mandamos toda la fuerza, concentración y buenas sensaciones.",
+    "Recordad: un día soñasteis con llegar donde hoy estáis. Así que disfrutad de cada metro... y permitíos dar vuestro 100%❤️‍🔥",
+    "¡Vamos a por ello equipo!🔥"
+  ],
+  "runners": [
+    {
+      "name": "Manuel Cristóbal",
+      "race": "Carrera Navideña de Mendavia",
+      "goal": "Rodaje disfrutando del ambiente",
+      "type": "Carrera popular",
+      "slug": "manuel-cristobal-2026-12-19-mendavia",
+      "details": {
+        "raceDate": "19/12/2026",
+        "distance": "5,3 km",
+        "location": "Mendavia, Navarra",
+        "time": "18:00",
+        "raceInfo": "La prueba absoluta de la XXVIII Carrera de Navidad «Denominaciones y Calidad» propone tres vueltas a un circuito urbano grande de 1.700 m, con salida y meta en el Paseo de La Carrera. El reglamento describe el número de vueltas y las distancias, pero no publica una relación de calles ni un plano detallado del trazado. El evento reúne también carreras infantiles y entrega premios con productos de denominación y calidad. El PDF del reglamento lleva en su portada el ordinal XXVII, mientras que el cartel municipal y los calendarios de atletismo identifican la convocatoria de 2026 como XXVIII; la edición se consigna aquí como aparece en la comunicación municipal y deportiva.",
+        "website": "https://www.mendavia.info/noticias-1/c/0/i/98978371/xxviii-carrera-de-navidad-sabado-19-desde-las-17-00-h",
+        "routeUrl": "https://rtsfiles.blob.core.windows.net/documentos/b8cb7f8f-bf84-4b99-ae91-6d2dd531407e.pdf",
+        "routeImage": ""
+      }
+    },
+    {
+      "name": "Jorge Cubero",
+      "race": "Carrera Navideña de Mendavia",
+      "goal": "Rodaje disfrutando del ambiente",
+      "type": "Carrera popular",
+      "slug": "jorge-cubero-2026-12-19-mendavia",
+      "details": {
+        "raceDate": "19/12/2026",
+        "distance": "5,3 km",
+        "location": "Mendavia, Navarra",
+        "time": "18:00",
+        "raceInfo": "La prueba absoluta de la XXVIII Carrera de Navidad «Denominaciones y Calidad» propone tres vueltas a un circuito urbano grande de 1.700 m, con salida y meta en el Paseo de La Carrera. El reglamento describe el número de vueltas y las distancias, pero no publica una relación de calles ni un plano detallado del trazado. El evento reúne también carreras infantiles y entrega premios con productos de denominación y calidad. El PDF del reglamento lleva en su portada el ordinal XXVII, mientras que el cartel municipal y los calendarios de atletismo identifican la convocatoria de 2026 como XXVIII; la edición se consigna aquí como aparece en la comunicación municipal y deportiva.",
+        "website": "https://www.mendavia.info/noticias-1/c/0/i/98978371/xxviii-carrera-de-navidad-sabado-19-desde-las-17-00-h",
+        "routeUrl": "https://rtsfiles.blob.core.windows.net/documentos/b8cb7f8f-bf84-4b99-ae91-6d2dd531407e.pdf",
+        "routeImage": ""
+      }
+    },
+    {
+      "name": "David Santamaría",
+      "race": "Media de Vitoria",
+      "goal": "Sub 1h40",
+      "type": "Media maratón",
+      "slug": "david-santamaria-2026-12-20-vitoria",
+      "details": {
+        "raceDate": "20/12/2026",
+        "distance": "21,097 km",
+        "location": "Vitoria-Gasteiz, Álava",
+        "time": "10:30",
+        "raceInfo": "La 48.ª Media Maratón de Vitoria-Gasteiz es una prueba homologada de asfalto organizada por la Federación Alavesa de Atletismo. Sale de Portal de Lasarte y finaliza en la plaza de Amadeo García de Salazar. El itinerario urbano enlaza Portal de Castilla y Avenida Gasteiz con calles del centro y de la zona norte, entre ellas Beato Tomás de Zumárraga, Adriano VI, Los Herrán y Portal de Legutiano; por las obras de esta última, la organización homologó de nuevo el circuito y desvía el tramo por Obispo Ballester y Reyes de Navarra antes de regresar hacia Francia. La organización publicó un mapa específico del recorrido 2026 en su web. Hay cuatro puestos de avituallamiento líquido en los km 5, 10, 15 y 20.",
+        "website": "https://www.mediamaratonvitoriagasteiz.com/",
+        "routeUrl": "https://www.mediamaratonvitoriagasteiz.com/wp-content/uploads/2026/12/MARATOI-ERDIA-RECORRIDO-2026-m.jpg",
+        "routeImage": "https://www.mediamaratonvitoriagasteiz.com/wp-content/uploads/2026/12/MARATOI-ERDIA-RECORRIDO-2026-m.jpg"
+      }
+    },
+    {
+      "name": "Lucía Alfaro",
+      "race": "Carrera Papá Noel Corte Inglés",
+      "goal": "Pasar un gran día junto a amigos y perrillos!",
+      "type": "Carrera popular",
+      "slug": "lucia-alfaro-2026-12-20-papa-noel",
+      "details": {
+        "raceDate": "20/12/2026",
+        "distance": "5 km aprox.",
+        "location": "Madrid, Madrid",
+        "time": "10:00",
+        "raceInfo": "La XV Carrera de Papá Noel es una cita urbana y solidaria organizada por Sport Life Ibérica con apoyo del Ayuntamiento de Madrid. La salida y la meta se sitúan en el paseo de Recoletos y la distancia es de aproximadamente 5 km. El Ayuntamiento describe el corredor por Recoletos, plaza de Colón y paseo de la Castellana, hasta el entorno de las glorietas de Emilio Castelar, Gregorio Marañón y San Juan de la Cruz; su ficha oficial de movilidad enumera los viales afectados, pero la página de recorrido de la organización no muestra un plano consultable. Los adultos participan con traje de Papá Noel y los menores con traje de elfo; el reglamento fija la salida a las 10:00 y un máximo de 11.000 participantes.",
+        "website": "https://www.lacarreradepapanoel.com/",
+        "routeUrl": "https://www.madrid.es/portales/munimadrid/es/Inicio/Movilidad-y-transportes/Incidencias-de-Trafico/Principales-incidencias-en-la-ciudad/Analisis-de-movilidad-de-la-Carrera-Solidaria-de-Papa-Noel-Madrid-2026-/?vgnextchannel=cbe0aa2dedcb1610VgnVCM2000001f4a900aRCRD&vgnextfmt=default&vgnextoid=9e1509e505632a10VgnVCM200000f921e388RCRD",
+        "routeImage": ""
+      }
+    },
+    {
+      "name": "Anna Castelló",
+      "race": "10k Cursa del Raval",
+      "goal": "Conseguir bajar 55´!",
+      "type": "10K",
+      "slug": "anna-castello-2026-12-20-raval",
+      "details": {
+        "raceDate": "20/12/2026",
+        "distance": "10 km",
+        "location": "Gandia, Valencia",
+        "time": "11:30",
+        "raceInfo": "La 33.ª Cursa a Peu al Raval — Memorial Vicent Mañó es una carrera popular de barrio organizada por la Associació de Veïns del Raval con el Ayuntamiento de Gandia. La salida y la meta están en la calle Pellers; además de la prueba adulta de 10 km, la jornada incluye carreras infantiles y una prueba inclusiva vinculada a la Fundació Espurna, cuyos miembros elaboran premios y colaboran en el avituallamiento. El organizador enlaza desde la ficha 2026 un track de Som Esport en Wikiloc de 9,98 km y +68 m, que pasa por Sant Josep, Sant Roc, la Colegiata de Santa María, el Pont de Ferro y el paseo fluvial. Wikiloc indica que ese track se subió en noviembre de 2024; aunque el enlace aparece en la página actual de la prueba, no se puede certificar que cada giro permanezca idéntico en 2026.",
+        "website": "https://www.somesport.com/cursa-a-peu-al-raval/",
+        "routeUrl": "https://es.wikiloc.com/rutas-carrera/xxxi-cursa-a-peu-al-raval-gandia-memorial-vicent-mano-192432086",
+        "routeImage": ""
+      }
+    },
+    {
+      "name": "Leticia Easton",
+      "race": "10k Cartama",
+      "goal": "Conseguir bajar de 56´!",
+      "type": "10K",
+      "slug": "leticia-easton-2026-12-20-cartama",
+      "details": {
+        "raceDate": "20/12/2026",
+        "distance": "10 km",
+        "location": "Cártama, Málaga",
+        "time": "11:30",
+        "raceInfo": "La XXI Carrera de Navidad Ciudad de Cártama, organizada por el Área de Deportes municipal y el Club de Atletismo Cártama, sale y termina en la pista del Estadio Municipal de Atletismo, dentro de la Ciudad Deportiva. La prueba absoluta es de 10 km; las fichas de inscripción de la modalidad absoluta indican salida a las 11:30, mientras que el Consorcio de Transporte sitúa el comienzo del evento a las 10:30, probablemente por el programa de categorías. Se conserva 11:30 para el 10K y la discrepancia queda señalada. La jornada incluye también una carrera de 4 km, carreras infantiles y modalidades de integración. El Consorcio confirma que el recorrido pasa por Cártama Estación y Cártama Pueblo antes de volver al estadio. No se ha localizado un plano del circuito ni un listado completo de calles para 2026, así que los tracks o reglamentos de ediciones anteriores no se presentan como trazado confirmado.",
+        "website": "https://web.faalive.com/inscriptions/270",
+        "routeUrl": "https://ctmam.es/afecciones-a-varias-rutas-por-la-carrera-de-navidad-de-cartama-del-domingo-20/",
+        "routeImage": ""
+      }
+    },
+    {
+      "name": "María Inés",
+      "race": "10k Cursa del Raval",
+      "goal": "Rondar los 65´!",
+      "type": "10K",
+      "slug": "maria-ines-2026-12-20-raval",
+      "details": {
+        "raceDate": "20/12/2026",
+        "distance": "10 km",
+        "location": "Gandia, Valencia",
+        "time": "11:30",
+        "raceInfo": "La 33.ª Cursa a Peu al Raval — Memorial Vicent Mañó es una carrera popular de barrio organizada por la Associació de Veïns del Raval con el Ayuntamiento de Gandia. La salida y la meta están en la calle Pellers; además de la prueba adulta de 10 km, la jornada incluye carreras infantiles y una prueba inclusiva vinculada a la Fundació Espurna, cuyos miembros elaboran premios y colaboran en el avituallamiento. El organizador enlaza desde la ficha 2026 un track de Som Esport en Wikiloc de 9,98 km y +68 m, que pasa por Sant Josep, Sant Roc, la Colegiata de Santa María, el Pont de Ferro y el paseo fluvial. Wikiloc indica que ese track se subió en noviembre de 2024; aunque el enlace aparece en la página actual de la prueba, no se puede certificar que cada giro permanezca idéntico en 2026.",
+        "website": "https://www.somesport.com/cursa-a-peu-al-raval/",
+        "routeUrl": "https://es.wikiloc.com/rutas-carrera/xxxi-cursa-a-peu-al-raval-gandia-memorial-vicent-mano-192432086",
+        "routeImage": ""
+      }
+    },
+    {
+      "name": "Marta Pastor",
+      "race": "Cursa Nadal Dels Elfs i Les Elfes",
+      "goal": "Reventar la marca personal en un circuito complicado",
+      "type": "5K",
+      "slug": "marta-pastor-2026-12-19-la-de-nadal",
+      "details": {
+        "raceDate": "19/12/2026",
+        "distance": "5 km",
+        "location": "Santa Coloma de Gramenet, Barcelona",
+        "time": "20:00",
+        "raceInfo": "La carrera solidaria La de Nadal, conocida también como la Cursa dels Elfs i les Elfes, está organizada por el Ayuntamiento de Santa Coloma de Gramenet con Running Vigia y FAVGRAM. La quinta edición de 2026 sale y llega a la Plaça de la Vila a las 20:00 y cubre un circuito urbano de 5 km. La recaudación se destina a la campaña solidaria; hay guardarropa y avituallamiento en meta, y todos los participantes reciben camiseta y gorro de elfo. El reglamento oficial confirma la distancia, la fecha y el punto de inicio, pero no incluye mapa ni relación de calles. Una guía externa consultada atribuye al circuito 5,5 km y una fecha diferente, en contradicción con la ficha municipal; por eso no se incorpora como trazado confirmado.",
+        "website": "https://esportsgramenet.cat/ladenadal",
+        "routeUrl": "https://esportsgramenet.cat/doc/pagines/723_Reglament-La-de-Nadal-2026.pdf",
+        "routeImage": ""
+      }
+    },
+    {
+      "name": "Ana Rappel",
+      "race": "Competición Power",
+      "goal": "Reventarlo!!",
+      "type": "Competición",
+      "slug": "ana-rappel-2026-12-19-competicion-power",
+      "details": {
+        "raceDate": "",
+        "distance": "",
+        "location": "",
+        "time": "",
+        "raceInfo": "No se ha podido vincular inequívocamente el nombre facilitado «Competición Power» con una prueba concreta de este fin de semana. Hay varias competiciones de fuerza con nombres similares y no se encontró una inscripción, convocatoria o listado de participantes que confirme cuál corresponde a Ana Rappel. Se conserva el nombre comunicado por el entrenador sin añadir datos no verificados.",
+        "website": "",
+        "routeUrl": "",
+        "routeImage": ""
+      }
+    },
+    {
+      "name": "Sara Rubio",
+      "race": "Media maratón Vitoria",
+      "goal": "Reventar marca en un día muy complicado por la meteo!",
+      "type": "Media maratón",
+      "slug": "sara-rubio-2026-12-20-vitoria",
+      "details": {
+        "raceDate": "20/12/2026",
+        "distance": "21,097 km",
+        "location": "Vitoria-Gasteiz, Álava",
+        "time": "10:30",
+        "raceInfo": "La 48.ª Media Maratón de Vitoria-Gasteiz es una prueba homologada de asfalto organizada por la Federación Alavesa de Atletismo. Sale de Portal de Lasarte y finaliza en la plaza de Amadeo García de Salazar. El itinerario urbano enlaza Portal de Castilla y Avenida Gasteiz con calles del centro y de la zona norte, entre ellas Beato Tomás de Zumárraga, Adriano VI, Los Herrán y Portal de Legutiano; por las obras de esta última, la organización homologó de nuevo el circuito y desvía el tramo por Obispo Ballester y Reyes de Navarra antes de regresar hacia Francia. La organización publicó un mapa específico del recorrido 2026 en su web. Hay cuatro puestos de avituallamiento líquido en los km 5, 10, 15 y 20.",
+        "website": "https://www.mediamaratonvitoriagasteiz.com/",
+        "routeUrl": "https://www.mediamaratonvitoriagasteiz.com/wp-content/uploads/2026/12/MARATOI-ERDIA-RECORRIDO-2026-m.jpg",
+        "routeImage": "https://www.mediamaratonvitoriagasteiz.com/wp-content/uploads/2026/12/MARATOI-ERDIA-RECORRIDO-2026-m.jpg"
+      }
+    }
+  ]
+}
